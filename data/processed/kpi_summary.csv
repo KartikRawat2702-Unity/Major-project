@@ -1,0 +1,8 @@
+metric,value,unit,definition
+Gross Revenue,9720132.69,currency,"Sum of Revenue across all rows in the cleaned dataset, including negative quantities and non-positive prices."
+Valid Sales Revenue,10636228.14,currency,"Sum of Revenue for rows flagged as valid_sales_revenue_record (positive quantity, positive unit price, and non-missing description)."
+Gross Transactions,535902.0,count,Count of rows in the cleaned dataset. This is a row-level transaction-record count because the dataset lacks an order identifier.
+Valid Sales Transactions,524231.0,count,Count of rows flagged as valid_sales_revenue_record.
+Unique Customers,4338.0,count,"Count of distinct CustomerID values among rows flagged as valid_customer_level_record, excluding missing CustomerID values."
+Total Quantity Sold,5570902.0,units,Sum of positive quantities for rows flagged as valid_sales_revenue_record.
+Average Revenue per Transaction Record,20.29,currency,Valid sales revenue divided by valid sales transaction records; this is a row-level proxy and not a true order-level average order value.

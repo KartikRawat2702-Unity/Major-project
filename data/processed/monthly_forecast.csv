@@ -1,0 +1,17 @@
+Month,actual_revenue,forecast_revenue,forecast_lower,forecast_upper,series_type,selected_model
+2010-12-01,820515.29,,,,historical,naive_previous_month
+2011-01-01,689673.22,,,,historical,naive_previous_month
+2011-02-01,522289.22000000003,,,,historical,naive_previous_month
+2011-03-01,715491.91,,,,historical,naive_previous_month
+2011-04-01,536509.771,,,,historical,naive_previous_month
+2011-05-01,768148.04,,,,historical,naive_previous_month
+2011-06-01,759952.3,,,,historical,naive_previous_month
+2011-07-01,716872.781,,,,historical,naive_previous_month
+2011-08-01,757831.38,,,,historical,naive_previous_month
+2011-09-01,1056215.622,,,,historical,naive_previous_month
+2011-10-01,1151153.57,,,,historical,naive_previous_month
+2011-11-01,1503807.07,,,,historical,naive_previous_month
+2011-12-01,637767.97,,,,historical,naive_previous_month
+2012-01-01,,637767.97,,,forecast,naive_previous_month
+2012-02-01,,637767.97,,,forecast,naive_previous_month
+2012-03-01,,637767.97,,,forecast,naive_previous_month

@@ -1,0 +1,6 @@
+category,rows,revenue,quantity
+Gross Activity,535902,9720132.69,5172225
+Valid Sales Revenue,524231,10636228.14,5570902
+Negative Quantity Records,10544,-893971.33,-471100
+Non-Positive Price Records,2421,-22124.12,-123137
+Missing CustomerID Records,134374,1443227.61,280119

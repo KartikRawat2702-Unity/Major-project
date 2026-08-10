@@ -1,0 +1,8 @@
+metric,definition,value,included_rows,excluded_rows
+Gross Revenue,Sum of Revenue across all cleaned rows.,9720132.69,All cleaned rows,None
+Valid Sales Revenue,Sum of Revenue for rows flagged as valid_sales_revenue_record.,10636228.14,Rows where valid_sales_revenue_record = True,Rows where valid_sales_revenue_record = False
+Gross Transactions,Count of all cleaned rows.,535902.0,All cleaned rows,None
+Valid Sales Transactions,Count of rows flagged as valid_sales_revenue_record.,524231.0,Rows where valid_sales_revenue_record = True,Rows where valid_sales_revenue_record = False
+Unique Customers,Distinct CustomerID values among rows flagged as valid_customer_level_record and with non-missing CustomerID.,4338.0,Rows where valid_customer_level_record = True,Rows with missing CustomerID or invalid sales criteria
+Total Quantity Sold,Sum of positive quantities among rows flagged as valid_sales_revenue_record.,5570902.0,Rows where valid_sales_revenue_record = True and Quantity > 0,Rows with non-positive quantity or invalid sales criteria
+Average Revenue per Transaction Record,"Valid sales revenue divided by valid sales transaction records; a row-level proxy, not a true order-level average order value.",20.29,Rows where valid_sales_revenue_record = True,Rows where valid_sales_revenue_record = False
